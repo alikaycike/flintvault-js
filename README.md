@@ -13,3 +13,7 @@ No CI. Run whatever is in `scripts/` locally.
 Defaults live in `config.json` when that file exists.
 
 Updated 25.
+
+## Layout
+
+Keep the public surface small. Internal helpers stay in `src/` or `internal/`.
